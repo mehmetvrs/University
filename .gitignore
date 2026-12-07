@@ -1,0 +1,5 @@
+# Derleme sonu oluşan ikili (binary) dosyalar
+build/
+*.o
+*.out
+ornek
